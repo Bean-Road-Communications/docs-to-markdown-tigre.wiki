@@ -88,23 +88,23 @@ called name.
 <li>If there are duplicate variable names, the first definition wins. That is, there is no overriding of variable values. If a single-line definition and a multi-line definition share the same variable name, the single-line definition wins.</li>
 </ul>
 <p>
-To use a variable value, use .$ followed by the variable name. For example, to use the value of the variable named z: .&dollar;z (which converts to: this is the value of the variable called z).
+To use a variable value, use .$ followed by the variable name. For example, to use the value of the variable named z: .$z (which converts to: this is the value of the variable called z).
 </p>
 <h3>Variable examples</h3>
 
 
 <ul>
 
-<li>.&dollar;name: Baby Sniglar</li>
+<li>.$name: Baby Sniglar</li>
 
-<li>.&dollar;z: this is the value of the variable called z</li>
+<li>.$z: this is the value of the variable called z</li>
 
-<li>.&dollar;multi: This is a multiline var value
+<li>.$multi: This is a multiline var value
 with two lines</li>
 
-<li>.&dollar;y: value of y</li>
+<li>.$y: value of y</li>
 
-<li>.&dollar;varTest: variable test (first single-line definition)</li>
+<li>.$varTest: variable test (first single-line definition)</li>
 </ul>
 <p>
 My name is Baby Sniglar. This is this is the value of the variable called z. This is This is a multiline var value
@@ -132,7 +132,7 @@ Result in this: This is the value of varTest: variable test (first single-line d
 
 
 <p>
-When you use a variable that is a code example, you must format it in a constant-width font, otherwise it will appear as normal text. For example, this is how the .&dollar;helloJava variable instance is formatted as normal text:
+When you use a variable that is a code example, you must format it in a constant-width font, otherwise it will appear as normal text. For example, this is how the .$helloJava variable instance is formatted as normal text:
 </p>
 <p>
 lang:  java
@@ -235,7 +235,7 @@ func main() {
 If you use an [UNDEFINED VAR]:undefinedVar, you will get a stern and visible warning. For example:
 </p>
 <p>
-This is a variable test (first single-line definition). My name is Baby Sniglar. This variable is [UNDEFINED VAR]:bogus. We need to alert for undefined variables. But we don’t care about unused variables. Another use of [UNDEFINED VAR]:bogus. This is .&dollar;multi: This is a multiline var value
+This is a variable test (first single-line definition). My name is Baby Sniglar. This variable is [UNDEFINED VAR]:bogus. We need to alert for undefined variables. But we don’t care about unused variables. Another use of [UNDEFINED VAR]:bogus. This is .$multi: This is a multiline var value
 with two lines.
 </p>
 <h3 id="unused-variables">Unused variables</h3>
@@ -248,5 +248,5 @@ Unused variables do not cause an error.
 
 
 <p>
-When you want to talk about .&dollar;varname, you need to use the HTML entity for $ instead of the $ sign itself (&amp;dollar;).
+When you want to talk about .$varname, you need to use the HTML entity for $ instead of the $ sign itself (&amp;dollar;).
 </p>
